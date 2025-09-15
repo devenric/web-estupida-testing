@@ -1,0 +1,24 @@
+.lista{border-radius: 15px;
+background-color: red;
+padding: 10px;}
+
+a{text-decoration: none;}
+
+p{width: 100px;
+    height: 50px;
+    overflow: auto;}
+
+img{width: 100px;}
+
+.caja{width: 300px;
+position: relative;}
+.rebote{position: absolute;
+width: 100px;
+animation: rebote 5s infinite;}
+@keyframes rebote{
+    0% {left: 0; top: 0;}
+    25% {left: 200px; top: 0;}
+    50% {left: 200px; top: 100px;}
+    75% {left: 0; top: 100px;}
+    100% {left: 0; top: 0;}
+}
